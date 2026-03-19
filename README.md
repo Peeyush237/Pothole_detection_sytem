@@ -1,3 +1,7 @@
+## 🚀 Live Demo
+
+[![Deploy](https://img.shields.io/badge/Live-Demo-green?style=for-the-badge&logo=vercel)](https://fixmyroad-65da.onrender.com/)
+
 # 🛣️ FixMyRoad - Pothole Detection & Reporting System 🚧
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
